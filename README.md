@@ -31,7 +31,6 @@
    Скопируйте файл `settings.example.toml`, переименуйте его в `settings.toml` и впишите свои ключи:
    * `token` — токен бота от `@BotFather`
    * `api_key` — ключ доступа от `checko.ru`
-   * `white_list` — Telegram ID администраторов и разрешённых пользователей
    * `url` — путь к базе данных (например, `sqlite+aiosqlite:///companies.db`)
 
 4. **Примените миграции базы данных и запустите бота:**
