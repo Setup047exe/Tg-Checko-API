@@ -1,0 +1,15 @@
+[bot]
+token = 'token' 
+use_proxy = true # or false
+proxy = 'proxy'
+white_list = [123456789, 987654321]
+
+
+[db]
+url = 'url sqlite ' # (or another database)
+echo = false
+
+[checko]
+api_key = 'your_checko_api_key'
+base_url = 'https://checko.ru'
+cache_ttl_hours = 24
