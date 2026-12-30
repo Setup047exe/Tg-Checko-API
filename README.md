@@ -19,7 +19,7 @@
 1. **Клонируйте репозиторий:**
    ```bash
    git clone https://github.com
-   cd https://github.com/Setup047exe/Tg-Checko-API
+   cd https://github.com
    ```
 
 2. **Установите зависимости через `uv`:**
